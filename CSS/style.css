@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+}
+
+.container {
+  display: flex;
+  max-width: 800px;
+  width: 100%;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden; /* evita que algo saia das bordas arredondadas */
+  box-shadow: 0px 12px 30px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+/* Efeito hover: card "flutua" ao passar o mouse */
+.container:hover {
+  transform: translateY(-8px);
+}
+
+.container .box.one {
+  padding: 35px 25px;
+  flex: 1; /* ocupa metade do container */
+}
+
+.details .topic {
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+}
+
+.details p {
+  color: #666;
+  font-size: 14px;
+  margin: 10px 0 20px;
+}
+
+.rating i {
+  color: #FFD700; 
+  font-size: 18px;
+  margin-right: 3px;
+  transition: transform 0.3s;
+}
+
+/* Efeito zoom quando passa o mouse sobre a estrela */
+.rating i:hover {
+  transform: scale(1.2);
+}
+
+.price-box {
+  margin: 20px 0;
+}
+
+
+.discount {
+  font-size: 16px;
+  color: #888;
+  text-decoration: line-through; /* Preço riscado */
+}
+
+.price {
+  font-size: 26px;
+  font-weight: 600;
+  color: #e63946;
+}
+
+.button1 button {
+  outline: none;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 5px 20px rgba(255,65,108,0.5);
+}
+
+/* Efeito hover no botão Add to Cart */
+.button1 button:hover {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  transform: scale(1.05);
+  box-shadow: 0px 8px 25px rgba(255,65,108,0.7);
+}
+
+.container .box.two {
+  flex: 1;
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.image-box {
+  text-align: center;
+}
+
+.image img {
+  width: 300px;
+  transition: transform 0.4s ease;
+}
+
+/* Efeito zoom + rotação quando passa o mouse na imagem */
+.image img:hover {
+  transform: scale(1.1) rotate(-2deg);
+}
+
+.info {
+  margin-top: 15px;
+  color: #fff;
+}
+
+.brand {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #00e6e6;
+}
+
+.shipping {
+  font-size: 14px;
+  margin-top: 5px;
+  opacity: 0.8;
+}
+
+.button2 button {
+  outline: none;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  padding: 8px 16px;
+  margin-top: 12px;
+  background: transparent;
+  font-size: 14px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Efeito hover no botão secundário */
+.button2 button:hover {
+  background: #fff;
+  color: #222;
+}
